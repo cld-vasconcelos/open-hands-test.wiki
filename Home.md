@@ -2,12 +2,12 @@
 
 ### Issue #1 - Add timestamps to models
 
-Add the date fields `created_at` and `updated_at` to all models. Both fields must be nullable.
+**Description:** Add the date fields `created_at` and `updated_at` to all models. Both fields must be nullable.
 
-Issue: https://github.com/runtimerevolution/revent-api/issues/173
-Pull requests:
-- GPT: https://github.com/runtimerevolution/revent-api/issues/173
-- Claude: https://github.com/runtimerevolution/revent-api/issues/184
+**Issue:** https://github.com/runtimerevolution/revent-api/issues/173
+**Pull requests:**
+- **GPT:** https://github.com/runtimerevolution/revent-api/issues/173
+- **Claude:** https://github.com/runtimerevolution/revent-api/issues/184
 
 ### Issue #2 - Create winners view
 
