@@ -56,7 +56,7 @@ In general, OpenHands showed better results when using Claude in comparison do G
 
 Here are some of the errors that GPT caused with its changes that Claude never showed:
 - Missing imports
-> - Example: On the first iteration of the solution for issue #2, OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file. (See commit)[[80/commits/80b5762720984c6041c42603314213c0afc1a4ba](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba)]
+> **Example:** On the first iteration of the solution for issue #2, OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file. (See commit)[[80/commits/80b5762720984c6041c42603314213c0afc1a4ba](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba)]
 - Invalid indentation
 - Example: In the initial commit for issue #2, 
 - Invalid class hierarchy inside the same file
