@@ -35,6 +35,6 @@ The response must be a set of contests with at least one winner, with each conte
 The response must be ordered by the date the contest ended.
 
 ## References
-[OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
-[OpenHands documentation](https://docs.all-hands.dev/)
-[Using the OpenHands GitHub Action](https://docs.all-hands.dev/modules/usage/how-to/github-action)
+- [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
+- [OpenHands documentation](https://docs.all-hands.dev/)
+- [Using the OpenHands GitHub Action](https://docs.all-hands.dev/modules/usage/how-to/github-action)
