@@ -52,22 +52,12 @@ These two models are in the list of recommended models in the OpenHands document
 
 ## Conclusions
 
-In general, OpenHands showed better results when using Claude in comparison do GPT. 
+In general, OpenHands showed better results when using Claude in comparison do GPT. When looking at the pull requests for the solutions for each issue its possible to see that it took considerable less tries to get a working solution (including tests) when using Claude. Issue #2 in particular, while with GPT it took 51 commits to get to a working solution for issue #2, with Claude it took only one for the same solution.
 
 Here are some of the errors that GPT caused with its changes that Claude never showed, with all of them being illustrated with examples from the pull request for the solution for issue #2:
 - **Missing imports**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba) OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file.
 - **Invalid indentation**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba#diff-20cd93b88262f629d02291fe20f4976a948c10de7890953f5768417ed2ffca07), the decorator for the `winners` query in the `queries.py` file has invalid indentation.
 - **Invalid class hierarchy inside the same file**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/829127f7b504c87f939d8d51f201cb0dbf6a1090) OpenHands updated the type of the field `winners` to be `List[WinnerType]` instead of `List[UserType]`. The class `WinnerType` is in the same file as `ContestType` but it is placed below, which does not allow `ContestType` to reference it.
-
-Here are some technical limitations showed by GPT that Claude did not show:
-   
-- Better understanding of the project structure. Claude usually continues the same 
-- Overall a better understanding of changes requests. Examples of requests that Clause provided correct solutions imeddiatly while GPT4 struggled to:
-        - Updates of class fields
-
-When using Claude, OpenHands provides a more structured and detailed explanation of the changes done to the code when compared to GPT.
-
-
 
 ## References
 - [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
