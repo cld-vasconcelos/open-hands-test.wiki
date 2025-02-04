@@ -39,7 +39,7 @@ The response must be a set of contests with at least one winner, with each conte
 The response must be ordered by the date the contest ended.
 
 **Pull requests:**
-- **GPT:** https://github.com/runtimerevolution/revent-api/pull/180
+- **GPT:** https://github.com/runtimerevolution/revent-api/pull/180 (Note: The last three commits were done using Claude)
 - **Claude:** https://github.com/runtimerevolution/revent-api/pull/187
 
 
@@ -58,6 +58,12 @@ Here are some of the errors that GPT caused with its changes that Claude never s
 - **Missing imports**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba) OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file.
 - **Invalid indentation**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba#diff-20cd93b88262f629d02291fe20f4976a948c10de7890953f5768417ed2ffca07), the decorator for the `winners` query in the `queries.py` file has invalid indentation.
 - **Invalid class hierarchy inside the same file**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/829127f7b504c87f939d8d51f201cb0dbf6a1090) OpenHands updated the type of the field `winners` to be `List[WinnerType]` instead of `List[UserType]`. The class `WinnerType` is in the same file as `ContestType` but it is placed below, which does not allow `ContestType` to reference it.
+
+GPT also showed some issues :
+- When asked to change the type of the field `winners` in the `ContestType` class, GPT ([see request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2625183833)) changed for the wrong class ([see commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/36a265bb3e86708c09f62cbb5d8c0546336bda89)). With Claude ([see request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2626846043)), it got it right the first try ([see commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/0100109de41f2074c3a557acb1dd73b0ecc06ce0))
+- GPT sometimes provided changes unrelated to what was requested. Here are some examples of it:
+- [Request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619603926) - [Commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/b2de3935a22adc4a0ff4391335d43a2412ab3d8f). [Previous commit for reference](https://github.com/runtimerevolution/revent-api/pull/180/commits/5173605fae50bbbbc3cdf25822526ce62894662c)
+- [Request]() - [Commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/489443769ea3cb5ff2608d3d83a4781225d2bce9). The query was duplicated and was requested the removal of the duplicate that was also badly implemented, but instead it removed it and created again.
 
 ## References
 - [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
