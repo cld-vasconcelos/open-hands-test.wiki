@@ -114,7 +114,6 @@ GPT also showed several issues interpreting requested changes, leading to incorr
 - When asked to rollback the last commit, it added content to the `README.md` file for unknown reasons. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619603926)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/b2de3935a22adc4a0ff4391335d43a2412ab3d8f). For reference, [The commit we asked to rollback](https://github.com/runtimerevolution/revent-api/pull/180/commits/5173605fae50bbbbc3cdf25822526ce62894662c).
 - When asked to remove a query was duplicated and also badly implemented, instead it removed it and created again. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#discussion_r1934177373)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/489443769ea3cb5ff2608d3d83a4781225d2bce9). 
 
-## References
+# References
 - [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
 - [OpenHands documentation](https://docs.all-hands.dev/)
-- [Using the OpenHands GitHub Action](https://docs.all-hands.dev/modules/usage/how-to/github-action)
