@@ -1,4 +1,4 @@
-OpenHands is an open-source platform that uses AI to assist in software development.
+OpenHands is an open-source AI-powered platform designed to assist in software development.
 
 There are multiple ways OpenHands can be used
 - [GUI Mode](https://docs.all-hands.dev/modules/usage/how-to/gui-mode)
@@ -8,7 +8,7 @@ There are multiple ways OpenHands can be used
 
 # Testing OpenHands
 ## Usage
-To test the usability of OpenHands we focused on the usage of OpenHands through GitHub actions.
+To evaluate OpenHands' usability, we tested its functionality through GitHub Actions.
 
 ## Models
 The models considered for our tests were the following:
@@ -17,11 +17,11 @@ The models considered for our tests were the following:
 
 These two models are in the list of recommended models in the OpenHands documentation, with the Claude 3.5 Sonnet being the most recommended. 
 
-For each model the same set of global instructions and test case descriptions were used. Any additional requests done to the AI agent were based on the results that each method produced so in many cases they are different.
+The same set of global instructions and test case descriptions was used for each model. Any additional requests done to OpenHands were based on the results that each method produced so in many cases, they differed.
 
 ## OpenHands global instructions
 
-When using the OpenHands GitHub action we can define a set of global instructions to be sent to the AI agent by writting them in an file names `.openhands_instructions` in the root of the project. Here are the instructions used for this testing process:
+When using the OpenHands GitHub Action, we can define global instructions for the AI agent by writing them in a file named .openhands_instructions at the root of the project. Here are the instructions used for this testing process:
 
 ### Overview
 This is a Python repository for Revent, a photo contest API built using the Django framework and the strawberry GraphQL library.
@@ -51,7 +51,8 @@ This is a Python repository for Revent, a photo contest API built using the Djan
 - Provide evidence of the changes by including the file path and content of the created or modified files in the completion message.
 
 ## Test cases
-Each of these test cases were issues.
+Each test case corresponds to an issue created in the repository, which we tasked OpenHands with solving. For each test case we added the pull requests that contain the solutions that OpenHands produced with each model.
+
 ### Issue #1 - Add timestamps to models
 
 **Description:** Add the date fields `created_at` and `updated_at` to all models. Both fields must be nullable.
@@ -94,11 +95,9 @@ The response must be ordered by the date the contest ended.
 - **GPT:** https://github.com/runtimerevolution/revent-api/pull/180 (Note: The last three commits were done using Claude)
 - **Claude:** https://github.com/runtimerevolution/revent-api/pull/187
 
-
-
 ## Conclusions
 
-In general, OpenHands showed better results when using Claude in comparison do GPT. When looking at the pull requests for the solutions for each issue its possible to see that it took considerable less tries to get a working solution (including tests) when using Claude. Issue #2 in particular, while with GPT it took 51 commits to get to a working solution for issue #2, with Claude it took only one for the same solution.
+Overall, OpenHands produced better results when using Claude compared to GPT. The solutions generated with Claude required fewer iterations and were more accurate from the start. For example, while solving Issue #2, GPT needed 51 commits to reach a working solution, whereas Claude achieved the same in just one commit.
 
 Here are some of the errors that GPT caused with its changes that Claude never showed, with all of them being illustrated with examples from the pull request for the solution for issue #2:
 - **Missing imports**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba) OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file.
