@@ -7,10 +7,50 @@ There are multiple ways OpenHands can be used
 - [GitHub Actions](https://docs.all-hands.dev/modules/usage/how-to/github-action)
 
 # Testing OpenHands
+## Usage
+To test the usability of OpenHands we focused on the usage of OpenHands through GitHub actions.
+
+## Models
+The models considered for our tests were the following:
+- GPT-4o (OpenAI)
+- Claude 3.5 Sonnet (Anthropic)
+
+These two models are in the list of recommended models in the OpenHands documentation, with the Claude 3.5 Sonnet being the most recommended.
+
+## OpenHands instructions
+
+`# OpenHands Instructions`
+
+`## Overview`
+`This is a Python repository for Revent, a photo contest API built using the Django framework and the strawberry GraphQL library.`
+
+`## Instructions for OpenHands AI Agent`
+`1. **Setup Development Environment**: Run `poetry install --no-root` to install the required packages for the project before making any changes. Ensure all dependencies are properly installed.`
+`2. **Understand the Problem Statement**: Carefully read the problem statement provided in the issue description.`
+`3. **Identify the Files to Modify**: Determine which files need to be created or modified to address the issue.`
+`4. **Implement the Solution**: Make the necessary code changes to solve the problem. Run the command `make migrations` to create the necessary database migration files.`
+`5. **Describe Changes**: Clearly describe the changes made to solve each step of the issue.`
+`6. **Documentation**: Update any relevant documentation to reflect the changes made.`
+`7. **Completion**: Once the issue is resolved, mark the task as complete.`
+`8. **Provide Evidence**: Include the file path and content of the created or modified files in the completion message to provide evidence of the changes made.`
+
+`## Best Practices`
+`- Maintain clear and concise code.`
+`- Follow Python coding standards and best practices.`
+`- Ensure all code is well-documented.`
+`- Write meaningful commit messages.`
+
+`## Testing`
+`- Write appropriate tests to ensure the applied changes are covered. Place these tests in the photo/tests directory.`
+`- Testing is not required as part of the workflow. Write the tests but skip executing them.`
+
+`## Final Steps`
+`- After completing the changes, finalize the task by marking it as complete.`
+`- Provide evidence of the changes by including the file path and content of the created or modified files in the completion message.`
 
 
 ## Test cases
-
+Each of these test cases were issues.
 ### Issue #1 - Add timestamps to models
 
 **Description:** Add the date fields `created_at` and `updated_at` to all models. Both fields must be nullable.
@@ -54,12 +94,6 @@ The response must be ordered by the date the contest ended.
 - **Claude:** https://github.com/runtimerevolution/revent-api/pull/187
 
 
-## Models
-Models considered:
-- GPT-4o (OpenAI)
-- Claude 3.5 Sonnet (Anthropic)
-
-These two models are in the list of recommended models in the OpenHands documentation, with the Claude 3.5 Sonnet being the most recommended. 
 
 ## Conclusions
 
