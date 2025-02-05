@@ -111,7 +111,7 @@ GPT also showed some issues interpreting what was being requested, resulting in 
 
 - Example 2: [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619684296) - [Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/378b52445aaf6e6e4ecbf91cca6edbf70892a7c1). After the previous changes we asked to remove the duplicates while leaving the first definition. The result was removing the first definition, going against what was explicitly asked. Also, the query was renamed for unkown reasons.
 
-- - Example 3: [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2621278159) - [Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/d7d6ddb5f12aafedfbc08efa89be1849daf47159). Different approach but same output was example 1. It also broke the `ContestType` class.
+ - Example 3: [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2621278159) - [Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/d7d6ddb5f12aafedfbc08efa89be1849daf47159). Different approach but same output was example 1. It also broke the `ContestType` class.
 
 - GPT sometimes provided changes unrelated to what was requested. Here are some examples of it:
 - [Request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619603926) - [Commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/b2de3935a22adc4a0ff4391335d43a2412ab3d8f). [Previous commit for reference](https://github.com/runtimerevolution/revent-api/pull/180/commits/5173605fae50bbbbc3cdf25822526ce62894662c)
