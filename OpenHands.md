@@ -15,9 +15,9 @@ The models considered for our tests were the following:
 - GPT-4o (OpenAI)
 - Claude 3.5 Sonnet (Anthropic)
 
-These two models are in the list of recommended models in the OpenHands documentation, with the Claude 3.5 Sonnet being the most recommended. 
+Both models are recommended in the OpenHands documentation, with Claude 3.5 Sonnet being the top recommendation
 
-The same set of global instructions and test case descriptions was used for each model. Any additional requests done to OpenHands were based on the results that each method produced so in many cases, they differed.
+The same set of global instructions and test case descriptions was used for each model. Additional requests to OpenHands were based on each model's outputs, leading to variations in the instructions given to OpenHands.
 
 ## OpenHands global instructions
 
@@ -104,7 +104,7 @@ Here are some of the errors that GPT caused with its changes that Claude never s
 - **Invalid indentation**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba#diff-20cd93b88262f629d02291fe20f4976a948c10de7890953f5768417ed2ffca07), the decorator for the `winners` query in the `queries.py` file has invalid indentation.
 - **Invalid class hierarchy inside the same file**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/829127f7b504c87f939d8d51f201cb0dbf6a1090) OpenHands updated the type of the field `winners` to be `List[WinnerType]` instead of `List[UserType]`. The class `WinnerType` is in the same file as `ContestType` but it is placed below, which does not allow `ContestType` to reference it.
 
-GPT also showed some issues :
+GPT also showed some issues interpreting what was being requested, resulting in wrong changes to the code. For example:
 - When asked to change the type of the field `winners` in the `ContestType` class, GPT ([see request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2625183833)) changed for the wrong class ([see commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/36a265bb3e86708c09f62cbb5d8c0546336bda89)). With Claude ([see request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2626846043)), it got it right the first try ([see commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/0100109de41f2074c3a557acb1dd73b0ecc06ce0))
 - GPT sometimes provided changes unrelated to what was requested. Here are some examples of it:
 - [Request](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619603926) - [Commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/b2de3935a22adc4a0ff4391335d43a2412ab3d8f). [Previous commit for reference](https://github.com/runtimerevolution/revent-api/pull/180/commits/5173605fae50bbbbc3cdf25822526ce62894662c)
