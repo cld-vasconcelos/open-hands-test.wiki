@@ -97,7 +97,7 @@ The response must be ordered by the date the contest ended.
 
 ## Conclusions
 
-Overall, **OpenHands** produced better results when using **Claude** compared to **GPT**. The solutions generated with **Claude** required fewer iterations and were more accurate from the start. For example, while solving Issue #2, **GPT** needed 51 commits to reach a working solution, whereas **Claude** achieved the same in just one commit.
+Overall, OpenHands produced better results when using **Claude** compared to **GPT**. The solutions generated with **Claude** required fewer iterations and were more accurate from the start. For example, while solving Issue #2, **GPT** needed 51 commits to reach a working solution, whereas **Claude** achieved the same in just one commit.
 
 Here are some of the errors that **GPT** caused with its changes that **Claude** never showed, with all of them being illustrated with examples from the pull request for the solution for issue #2:
 - **Missing imports**. Example: In this [commit](https://github.com/runtimerevolution/revent-api/pull/180/commits/80b5762720984c6041c42603314213c0afc1a4ba) OpenHands created new types `WinnerType`, `WinnerSubmissionType` and `WinnerPictureType` in the `types.py` file and used them correctly on the new query `winners` in the `queries.py` file, but did not included them in the imports of that file.
