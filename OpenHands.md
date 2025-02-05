@@ -22,10 +22,13 @@ These two models are in the list of recommended models in the OpenHands document
 `# OpenHands Instructions`
 
 `## Overview`
+
 `This is a Python repository for Revent, a photo contest API built using the Django framework and the strawberry GraphQL library.`
 
 `## Instructions for OpenHands AI Agent`
+
 `1. **Setup Development Environment**: Run `poetry install --no-root` to install the required packages for the project before making any changes. Ensure all dependencies are properly installed.`
+
 `2. **Understand the Problem Statement**: Carefully read the problem statement provided in the issue description.`
 `3. **Identify the Files to Modify**: Determine which files need to be created or modified to address the issue.`
 `4. **Implement the Solution**: Make the necessary code changes to solve the problem. Run the command `make migrations` to create the necessary database migration files.`
